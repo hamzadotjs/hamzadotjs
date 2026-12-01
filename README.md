@@ -11,14 +11,14 @@
         -                                     |
                                               |   # Currently building...
                                               |   ❯ cat projects.txt
-                                              |   tasker, fetcher
+                                              |   Smarker, tasker, fetcher, web-gen
                                               |  
                                               |   # Reach me out using... 
                                               |   ❯ xdg-open "https://t.me/dumhamza"
                                               |   ❯ xdg-open "https://discord.com/users/1384129644856348673"
 ```
 
-### [neoapps](github.com/neoapps-dev) is my partner in crime, btw
+###### [neoapps](github.com/neoapps-dev) is my partner in crime, btw
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamzadotjs&label=Profile%20views&color=0e75b6&style=flat" alt="hamzadotjs" />
